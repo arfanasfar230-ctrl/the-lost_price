@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lost Price — Checkout</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=MedievalSharp&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-parchment">
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <h1 class="title">Lost Price</h1>
+      <nav class="nav">
+        <a href="index.html" class="nav-link">Beranda</a>
+        <a href="sell.html" class="nav-link">Jual</a>
+        <a href="buy.html" class="nav-link">Beli</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main class="container main">
+    <section class="card medieval-card">
+      <h2>Form Pembelian</h2>
+      <p>Anda akan membeli barang: <strong id="item-name-label"></strong></p>
+
+      <form id="checkout-form" class="form medieval-form">
+        <label for="nama">Nama Pembeli</label>
+        <input type="text" id="nama" required placeholder="Nama lengkap Anda" />
+
+        <label for="alamat">Alamat Lengkap</label>
+        <textarea id="alamat" rows="3" required placeholder="Alamat lengkap pengiriman"></textarea>
+
+        <label for="metode">Metode Pembayaran</label>
+        <select id="metode" required>
+          <option value="Transfer Bank">Transfer Bank</option>
+          <option value="COD (Bayar di Tempat)">COD (Bayar di Tempat)</option>
+          <option value="Dompet Digital">Dompet Digital</option>
+        </select>
+
+        <button type="submit" class="btn gold">Kirim Pesanan</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>Setelah pesanan dikirim, penjual akan menerima notifikasi pembelian.</small>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
